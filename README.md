@@ -47,8 +47,6 @@
 
 - 💬 Favourite Quotes: 
 
-  > “Premature optimization is the root of all evil” - Donald knuth
-
   > "You don't have to be great to start, but you have to start to be great"  - Zig Zagler
 
 
